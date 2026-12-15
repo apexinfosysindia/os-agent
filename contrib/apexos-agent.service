@@ -1,5 +1,5 @@
 [Unit]
-Description=ApexOS Agent
+Description=Lareton OS Agent
 DefaultDependencies=no
 Requires=dbus.socket udisks2.service
 After=dbus.socket sysinit.target

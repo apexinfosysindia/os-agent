@@ -25,7 +25,7 @@ const (
 	kernelCommandLine      = "/mnt/boot/cmdline.txt"
 	tmpKernelCommandLine   = "/mnt/boot/.tmp.cmdline.txt"
 	sshAuthKeyFileName     = "/root/.ssh/authorized_keys"
-	// dropbear, which consumes authorized_keys on ApexOS, ignores
+	// dropbear, which consumes authorized_keys on Lareton, ignores
 	// lines longer than MAX_AUTHKEYS_LINE (3000 bytes) and treats lines over
 	// 10000 bytes as end-of-file, hiding all keys after them.
 	sshAuthKeyMaxLength       = 3000
@@ -62,7 +62,7 @@ func (d system) ScheduleWipeDevice() (bool, *dbus.Error) {
 		return false, dbus.MakeFailedError(err)
 	}
 
-	// Boot is mounted sync on ApexOS, so just rename should be fine.
+	// Boot is mounted sync on Lareton, so just rename should be fine.
 	err = os.Rename(tmpKernelCommandLine, kernelCommandLine)
 	if err != nil {
 		err = fmt.Errorf("failed to replace kernel command line: %w", err)
@@ -79,7 +79,7 @@ func (d system) ScheduleWipeDevice() (bool, *dbus.Error) {
 // check for the file format, not policy: any entry the OpenSSH parser
 // accepts (including options) passes. Control characters are rejected so a
 // single call can never write more than one line. Unlike sshd, dropbear
-// (the consumer of this file on ApexOS) does not treat tab as a
+// (the consumer of this file on Lareton) does not treat tab as a
 // field separator, so tabs are rejected as well.
 func validateSSHAuthKey(newKey string) (string, error) {
 	key := strings.TrimSpace(newKey)

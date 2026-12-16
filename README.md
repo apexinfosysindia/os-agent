@@ -1,20 +1,20 @@
-# Agent for ApexOS
+# Agent for Lareton
 
-This is the OS Agent for ApexOS. It is used for ApexOS
-and ApexOS Supervised installation types and it allows the
-ApexOS Supervisor to communicate with the host operating system.
+This is the OS Agent for Lareton. It is used for Lareton
+and Lareton Supervised installation types and it allows the
+Lareton Supervisor to communicate with the host operating system.
 
 ## Installation & Update
 
-### Using the ApexOS Operating System
+### Using the Lareton OS
 
-The OS Agent is pre-installed with the ApexOS Operating System.
+The OS Agent is pre-installed with the Lareton OS.
 
-Updates are part of the ApexOS Operating System updates, which
-the ApexOS UI will offer to upgrade to when there is a new version
+Updates are part of the Lareton OS updates, which
+the Lareton UI will offer to upgrade to when there is a new version
 available.
 
-### Using ApexOS Supervised on Debian
+### Using Lareton Supervised on Debian
 
 Download the latest Debian package from OS Agent GitHub release page at:
 

@@ -1,5 +1,5 @@
 {
-	"name": "Go ApexOS Agent",
+	"name": "Go Lareton OS Agent",
 	"build": {
 		"dockerfile": "Dockerfile",
 		"args": {

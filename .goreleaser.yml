@@ -33,9 +33,9 @@ changelog:
   sort: asc
 
 nfpms:
-  - maintainer: ApexOS <hello@apexinfosys.in>
-    description: ApexOS Agent
-    homepage: https://www.apexinfosys.in
+  - maintainer: Lareton <hello@apexinfosys.in>
+    description: Lareton OS Agent
+    homepage: https://www.lareton.com
     license: Apache 2.0
     section: default
     priority: extra
